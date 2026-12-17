@@ -5,11 +5,11 @@
 }
 
 #title #big{
-  height: 60px;
+  height: 80px;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 45px;
+  font-size: 50px;
   margin-bottom:0%;
 }
 
@@ -34,19 +34,19 @@ body {
 }
 
 #banner {
-  background-color:#f6e5d7;
+  background-color:#ffe8d6;
   min-height: 60px;
   display: flex;
   justify-content: space-around;
   align-items: center;
   flex-wrap: wrap;
   gap: 5px;
-  padding: 10px 20px;
+  padding:10px 20px;
   border-radius: 25px;
 }
 
 a {
-    background-color:#f6e5d7;
+    background-color:#ffe7d4;
 }
 
 nav a{
@@ -74,16 +74,14 @@ nav a:hover{
 
 #intro-image img{
   flex:1;
+  margin-top:6%;
   border-radius: 25px;
-  margin-bottom:1%;
-  margin-top:10px;
 }
 
 #intro h2{
     color:#386f64;
     font-size:40px;
     font-family:Times New Roman;
-    margin-bottom:1%;
 }
 
 #intro p{
@@ -104,6 +102,7 @@ nav a:hover{
   text-align: center;
   background-color:#f4d58f;
   border-radius:25px;
+  margin-top:2%;
 }
 
 #places-title h2 {
@@ -119,18 +118,22 @@ nav a:hover{
 
 #Tikal {
     background-color: lightgreen;
+    font-size:20px;
 }
 
 #Lake {
     background-color: lightblue;
+    font-size:20px;
 }
 
 #Antigua {
     background-color: #e5cdf9;
+    font-size:20px;
 }
 
 #Semuc {
     background-color: lightpink;
+    font-size:20px;
 }
 
 #funfacts {
@@ -138,7 +141,7 @@ nav a:hover{
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap:20px;
 }
 
 
@@ -147,7 +150,7 @@ nav a:hover{
   text-align: center;
   background-color:#ff977c;
   border-radius:25px;
-  margin-top:1%;
+  margin-top:2%;
 }
 
 #funfacts-title h2 {
@@ -156,13 +159,160 @@ nav a:hover{
 
 #funfacts-list {
   flex: 1;
-  font-size: 25px;
-  color:#330c5a
+  font-size: 28px;
+  color:#330c5a;
+  font-family:Times New Roman;
 }
 
 #funfacts-image-right img {
-  border-radius: 20px;
+  border-radius: 15px;
 }
 #funfacts-image-left img {
-  border-radius: 20px;
+  border-radius: 15px;
+}
+
+#culture-image-intro{
+  margin-top:2%;
+  margin-bottom:2%;
+
+}
+
+#culture-images{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+#culture-images .im{
+  width:28%;
+}
+
+#food-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+#Pepian {
+    background-color: rgb(205, 239, 255);
+    font-size:20px;
+}
+
+#Tamales{
+    background-color:rgb(235, 215, 255);
+    font-size:20px;
+}
+
+#Tostadas {
+    background-color: rgb(255, 201, 238);
+    font-size:20px;
+}
+#Shucos{
+    background-color: rgb(255, 210, 161);
+    font-size:20px;
+}
+
+p{
+  font-size:25px;
+  font-family:Times New Roman;
+}
+
+#intro-image img{
+  flex:1;
+  margin-top:7%;
+  border-radius: 25px;
+}
+
+#Pepian,#Tamales, #Tostadas, #Shucos{
+  display:flex;
+  align-items: center;
+  width:45%;
+  height:45%;
+  gap:15px
+}
+
+#Pepian{
+  margin-bottom: 0%;
+
+}
+#food-images{
+  display: flex;
+  gap:20px;
+}
+#food-image{
+  margin-top:2%;
+  margin-bottom: 2%;
+}
+img{
+  border-radius:10px;
+}
+
+#h3{
+  font-family:Times New Roman;
+}
+
+
+#Holy-Week {
+    font-size:20px;
+}
+
+#Traditional-Clothes{
+    font-size:20px;
+}
+
+#All-Saints {
+    font-size:20px;
+}
+#Independence{
+    font-size:20px;
+}
+#Music{
+    font-size:20px;
+}
+#Worry-Dolls{
+    font-size:20px;
+}
+
+
+
+.container {
+  position: relative;
+  width: 50%;
+}
+
+.image {
+  display: block;
+  width: 60%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height:50%;
+  width:50%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #008CBA;
+}
+
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
 }
