@@ -23,7 +23,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 20px;
+  font-size: 25px;
   margin-top:0%;
 }
 
@@ -80,7 +80,7 @@ nav a:hover{
 
 #intro h2{
     color:#386f64;
-    font-size:40px;
+    font-size:45px;
     font-family:Times New Roman;
 }
 
@@ -181,7 +181,7 @@ nav a:hover{
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 15px;
+  gap: 30px;
 }
 
 #culture-images .im{
@@ -254,65 +254,53 @@ img{
 }
 
 
-#Holy-Week {
+#attractions-images{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+
+#Holy-Week{
+    background-color: rgb(190, 255, 201);
     font-size:20px;
 }
 
 #Traditional-Clothes{
+    background-color:rgb(255, 209, 241);
     font-size:20px;
 }
 
-#All-Saints {
+#All-Saints{
+    background-color: rgb(191, 225, 226);
     font-size:20px;
 }
 #Independence{
+    background-color: rgb(239, 231, 164);
     font-size:20px;
 }
+
 #Music{
+    background-color: rgb(249, 148, 148);
     font-size:20px;
 }
 #Worry-Dolls{
+    background-color: rgb(239, 164, 206);
     font-size:20px;
 }
 
-
-
-.container {
-  position: relative;
-  width: 50%;
+#attractions-image-intro{
+  margin-top: 2%;
+  margin-bottom: 2%;
 }
 
-.image {
-  display: block;
-  width: 60%;
-  height: auto;
+#attractions-images img{
+  filter: grayscale(60%);
+  transition:0.5s;
 }
 
-.overlay {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height:50%;
-  width:50%;
-  opacity: 0;
-  transition: .5s ease;
-  background-color: #008CBA;
+#attractions-images img:hover{
+  filter:grayscale(0%);
 }
 
-.container:hover .overlay {
-  opacity: 1;
-}
-
-.text {
-  color: white;
-  font-size: 20px;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  -webkit-transform: translate(-50%, -50%);
-  -ms-transform: translate(-50%, -50%);
-  transform: translate(-50%, -50%);
-  text-align: center;
-}
