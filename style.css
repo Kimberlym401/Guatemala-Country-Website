@@ -76,12 +76,14 @@ nav a:hover{
   flex:1;
   margin-top:6%;
   border-radius: 25px;
+  margin-bottom:3%;
 }
 
 #intro h2{
     color:#386f64;
     font-size:45px;
     font-family:Times New Roman;
+    margin-bottom:0%;
 }
 
 #intro p{
@@ -102,7 +104,7 @@ nav a:hover{
   text-align: center;
   background-color:#f4d58f;
   border-radius:25px;
-  margin-top:2%;
+  margin-top:0.5%;
 }
 
 #places-title h2 {
@@ -304,3 +306,9 @@ img{
   filter:grayscale(0%);
 }
 
+h6{
+  font-size:28px;
+   color:#330c5a;
+   font-weight:1;
+   font-family:Times New Roman;
+}
